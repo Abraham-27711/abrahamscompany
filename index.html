@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abraham's Company</title>
+
+<style>
+:root{
+--blue:#2563EB;
+--yellow:#FACC15;
+--white:#FFFFFF;
+--dark:#0F172A;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:var(--white);
+color:var(--dark);
+line-height:1.6;
+}
+
+header{
+background:var(--blue);
+color:white;
+padding:20px;
+position:sticky;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.logo span{
+color:var(--yellow);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:100px 20px;
+text-align:center;
+background:linear-gradient(135deg,#2563EB,#1D4ED8);
+color:white;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 30px;
+background:var(--yellow);
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:70px 20px;
+}
+
+.section-title{
+text-align:center;
+font-size:2.2rem;
+margin-bottom:40px;
+color:var(--blue);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,0,0,.1);
+border-top:5px solid var(--yellow);
+}
+
+.card h3{
+color:var(--blue);
+margin-bottom:10px;
+}
+
+.about{
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+background:var(--blue);
+color:white;
+text-align:center;
+padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">
+A<span>C</span>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h1>ABRAHAM'S COMPANY</h1>
+
+<p>
+Making PSP Games Look Better
+</p>
+
+<a href="#services" class="btn">
+Explore Our Services
+</a>
+</section>
+
+<section id="services" class="section">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HD Texture Packs</h3>
+<p>
+High-quality PPSSPP texture packs that improve
+graphics and visual quality.
+</p>
+</div>
+
+<div class="card">
+<h3>Game Enhancements</h3>
+<p>
+Custom upgrades and modifications designed
+to improve gameplay experience.
+</p>
+</div>
+
+<div class="card">
+<h3>Tutorials</h3>
+<p>
+Step-by-step installation guides and gaming tips
+for PPSSPP users.
+</p>
+</div>
+
+<div class="card">
+<h3>Gaming Community</h3>
+<p>
+Join fellow gamers and stay updated on the latest
+texture packs and mod releases.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="section">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<p>
+Abraham's Company was founded by
+<strong>Abraham Ocloo</strong>
+with a vision of helping gamers enjoy PSP classics
+with enhanced graphics and better gaming experiences.
+</p>
+
+<br>
+
+<p>
+We specialize in texture packs, game enhancements,
+tutorials, and gaming content for the PPSSPP community.
+Our mission is to bring modern visuals to classic games.
+</p>
+
+</div>
+
+</section>
+
+<section id="contact" class="section">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>Founder:</strong> Abraham Ocloo</p>
+
+<p><strong>Business:</strong> Abraham's Gaming</p>
+
+<p><strong>Industry:</strong> Gaming & PPSSPP Enhancements</p>
+
+<p><strong>Email:</strong> abrahamocloo119@gmail.com</p>
+
+<p><strong>Facebook:</strong> @Abraham's Gaming</p>
+
+<p><strong>YouTube:</strong> Abraham's Company Gaming</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Abraham's Company | Founded by Abraham Ocloo
+</footer>
+
+</body>
+</html>
